@@ -8,6 +8,7 @@ import ClassesResultsPage from './pages/ClassesResultsPage.jsx'
 import CoursesPage from './pages/CoursesPage.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 import ContactPage from './pages/ContactPage.jsx'
+import TestimonialsPage from './pages/TestimonialsPage.jsx'
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
             <Route path="/courses" element={<CoursesPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/testimonials" element={<TestimonialsPage />} />
             <Route path="*" element={<HomePage />} />
           </Routes>
         </main>

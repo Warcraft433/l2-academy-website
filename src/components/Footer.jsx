@@ -33,7 +33,7 @@ export default function Footer() {
         <div className="footer-brand">
           <Logo variant="dark" />
           <p className="footer-desc">
-            Personalized one-to-one tuition—online and offline where applicable—built around concept clarity and student confidence.
+            Full and individual subject tuition, language reading and writing classes, and exam-oriented programs.
           </p>
         </div>
 
@@ -87,7 +87,7 @@ export default function Footer() {
 
       <div className="container footer-bottom">
         <span>© {new Date().getFullYear()} {academy.legalName}. All rights reserved.</span>
-        <span>One-to-One Online &amp; Offline Tuition</span>
+        <span>Online Tuition · Offline Mathematics Classes</span>
       </div>
     </footer>
   )

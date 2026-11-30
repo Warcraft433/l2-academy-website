@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ArrowRight, Calendar, Clock, Laptop, Sparkles, Users } from 'lucide-react'
-import { courseCategories, coursesList, mathStrengthPoints } from '../data/coursesData.js'
+import { courseCategories, coursesList, institutionDetails, mathStrengthPoints } from '../data/coursesData.js'
 import SectionHeading from '../components/SectionHeading.jsx'
 import Reveal from '../components/Reveal.jsx'
 
@@ -40,22 +40,22 @@ export default function CoursesPage() {
           <span className="page-kicker">Subjects &amp; Tuition Details</span>
           <h1>Courses &amp; Tuition Details</h1>
           <p>
-            Flexible one-to-one tuition across Mathematics, Sciences, English, Computer Science, and Higher Education Mathematics. All timings and schedules can be tailored to the student.
+            Full subject and individual subject tuition, language classes, and additional programs. The details below follow the academy’s current course information.
           </p>
         </div>
       </section>
 
-      {/* Mathematics — Key Strength Highlight */}
+      {/* Teaching method based on the supplied institution details */}
       <section className="section-block section-tinted">
         <div className="container">
           <Reveal className="math-spotlight-card">
             <div className="math-spotlight-intro">
               <span className="pill-badge">
-                <Sparkles size={14} /> Academy’s Key Strength
+                <Sparkles size={14} /> Teaching Method
               </span>
-              <h2>Making Mathematics Simple, Meaningful &amp; Interesting.</h2>
+              <h2>Syllabus coverage, practice, and exam preparation.</h2>
               <p>
-                While L² Academy is committed to quality guidance across every subject we teach, Mathematics is our signature strength. Our founder specializes in helping students understand concepts clearly—so even learners who once disliked Mathematics can build real confidence.
+                Tuition includes syllabus coverage, question paper practice, and exam preparation. Online class times are arranged around the student’s timetable.
               </p>
             </div>
             <div className="math-points-grid">
@@ -74,8 +74,8 @@ export default function CoursesPage() {
       <section className="section-block">
         <div className="container">
           <SectionHeading
-            title="Explore Subjects & Schedules"
-            subtitle="Filter by subject category. Exact timings, batch options, and fee details are confirmed during enquiry."
+            title="Courses & Tuition Details"
+            subtitle="Classes are 1.5 hours long, with a minimum of two classes per week. Fees depend on the number of classes."
           />
 
           <div className="category-filter-bar" role="tablist" aria-label="Filter courses by subject">
@@ -98,7 +98,7 @@ export default function CoursesPage() {
               <Reveal key={course.id} className={`course-detail-card ${course.highlight ? 'is-featured' : ''}`}>
                 <div className="course-detail-top">
                   <span className="course-cat-tag">{course.category}</span>
-                  {course.highlight && <span className="core-tag">Core Strength</span>}
+                  {course.highlight && <span className="core-tag">Available</span>}
                 </div>
                 <h3>{course.title}</h3>
                 <p className="course-grade">{course.gradeLevel}</p>
@@ -130,6 +130,23 @@ export default function CoursesPage() {
                   Enquire / Join <ArrowRight size={15} />
                 </Link>
               </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-block section-tinted">
+        <div className="container">
+          <SectionHeading
+            title="Academy Details"
+            subtitle="Additional teaching and qualification information supplied by the institution."
+          />
+          <div className="courses-detail-grid">
+            {institutionDetails.map((item) => (
+              <div key={item.label} className="surface-card">
+                <span className="course-cat-tag">{item.label}</span>
+                <p className="card-muted" style={{ marginTop: '8px' }}>{item.value}</p>
+              </div>
             ))}
           </div>
         </div>

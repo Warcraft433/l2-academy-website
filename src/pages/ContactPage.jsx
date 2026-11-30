@@ -69,7 +69,7 @@ export default function ContactPage() {
     if (!academy.email) {
       setStatus({
         type: 'info',
-        text: 'Enquiry details validated. Direct email delivery is not configured yet—add the academy email or WhatsApp number in src/data/academyData.js to enable instant sending.',
+        text: 'Enquiry details validated. Contact details have not been provided yet, so direct delivery is not configured.',
       })
       return
     }
@@ -92,7 +92,7 @@ export default function ContactPage() {
           <span className="page-kicker">Parents &amp; Students</span>
           <h1>Contact &amp; Enquiry</h1>
           <p>
-            Designed for quick mobile enquiries. Reach out to discuss classes, timings, online or offline tuition, and a free introductory demo.
+            Ask about available subjects, the online schedule, offline Mathematics classes, and fees based on class frequency.
           </p>
         </div>
       </section>
@@ -225,7 +225,7 @@ export default function ContactPage() {
                   <span>Tuition Mode</span>
                   <select name="mode" value={form.mode} onChange={handleChange}>
                     <option value="Online Tuition">Online Tuition</option>
-                    <option value="Offline Tuition (where applicable)">Offline Tuition (where applicable)</option>
+                    <option value="Offline Mathematics Tuition">Offline Mathematics Tuition</option>
                     <option value="Open to Either">Open to Either</option>
                   </select>
                 </label>

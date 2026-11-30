@@ -1,7 +1,7 @@
 export const academy = {
   name: 'L² Academy',
   legalName: 'L Square Academy',
-  tagline: 'One on One Online Tuition',
+  tagline: 'Online & Offline Tuition',
   // Replace these placeholder values with the academy's real details when ready.
   phone: '',
   phoneDisplay: '+91 XXXXX XXXXX (Placeholder)',
@@ -9,7 +9,7 @@ export const academy = {
   whatsappDisplay: 'WhatsApp number to be added',
   email: '',
   emailDisplay: 'admissions@l2academy.example (Placeholder)',
-  location: 'Online Classes Worldwide · Offline Location (To be updated)',
+  location: 'Online classes available · Offline location: academy location (address to be added)',
   instagram: '',
   facebook: '',
   youtube: '',
@@ -21,13 +21,14 @@ export const academy = {
 export const navigation = [
   { label: 'Home', path: '/' },
   { label: 'Classes & Results', path: '/classes-results' },
+  { label: 'Testimonials', path: '/testimonials' },
   { label: 'Courses', path: '/courses' },
   { label: 'About Us', path: '/about' },
   { label: 'Contact', path: '/contact' },
 ]
 
 export const heroHighlights = [
-  { icon: 'UsersRound', title: 'One-to-One Classes', subtitle: 'Individual focus' },
+  { icon: 'UsersRound', title: 'Personal Tuition', subtitle: 'Full or selected subjects' },
   { icon: 'BookOpen', title: 'Concept Clarity', subtitle: 'Step-by-step teaching' },
   { icon: 'ClipboardCheck', title: 'Regular Practice', subtitle: 'Guided assessments' },
   { icon: 'MessageCircleMore', title: 'Doubt Support', subtitle: 'Open question time' },
@@ -37,52 +38,52 @@ export const whyAcademy = [
   {
     icon: 'UserRoundCheck',
     title: 'Personalized Learning',
-    text: 'Sessions adapt to each student’s pace, comfort, and current understanding.',
+    text: 'Choose full subject tuition for LKG to Class 7 or select individual subjects from Class 5 to Plus Two.',
   },
   {
     icon: 'Laptop',
     title: 'Online & Offline Options',
-    text: 'Convenient one-to-one online tuition from home, with offline support where applicable.',
+    text: 'Online classes are scheduled around the student timetable. Offline Mathematics tuition is available at the academy location from Class 6 to Engineering.',
   },
   {
     icon: 'Layers',
     title: 'Clear Study Support',
-    text: 'Structured explanations, practice problems, and concept notes tailored to the syllabus.',
+    text: 'Tuition covers the syllabus, question paper practice, and exam preparation.',
   },
   {
     icon: 'TrendingUp',
     title: 'Steady Progress',
-    text: 'Regular check-ins and practice help students build confidence over time.',
+    text: 'Class frequency starts at twice per week and can increase based on parent requirements.',
   },
 ]
 
 export const homeCoursePreviews = [
   {
-    category: 'Mathematics',
+    category: 'Offline Mathematics',
     title: 'Mathematics',
-    subtitle: 'School & Higher Education',
-    description: 'Our core strength — concept-first guidance from foundational arithmetic to advanced mathematics.',
+    subtitle: 'Class 6 to Engineering · Offline',
+    description: 'Offline Mathematics tuition at the academy location, with online subject classes also available.',
     icon: 'Calculator',
   },
   {
-    category: 'Science',
-    title: 'Science',
-    subtitle: 'Physics, Chemistry & Biology',
-    description: 'Clear explanations connecting textbook concepts to everyday understanding.',
+    category: 'Plus One & Plus Two',
+    title: 'Plus One & Plus Two',
+    subtitle: 'Four study streams',
+    description: 'Subject tuition for Science, Commerce, Humanities, and Computer Science.',
     icon: 'Atom',
   },
   {
-    category: 'English',
-    title: 'English',
-    subtitle: 'Reading, Writing & Grammar',
-    description: 'Support for comprehension, communication, and confident written expression.',
+    category: 'Languages',
+    title: 'Language Classes',
+    subtitle: 'Four languages',
+    description: 'Reading and writing classes in English, Malayalam, Hindi, and Arabic.',
     icon: 'BookOpenText',
   },
   {
-    category: 'Other',
-    title: 'Other Subjects',
-    subtitle: 'Computer Science & More',
-    description: 'Additional school and higher education subjects arranged based on student needs.',
+    category: 'Full Subject Tuition',
+    title: 'Full Subject Tuition',
+    subtitle: 'LKG to Class 7',
+    description: 'All subjects covered by one teacher for students from LKG through Class 7.',
     icon: 'Layers',
   },
 ]

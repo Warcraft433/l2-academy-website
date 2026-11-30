@@ -28,9 +28,9 @@ const iconMap = {
 }
 
 const heroPillars = [
-  { icon: UserRound, title: 'One-to-One Focus', subtitle: 'Personal attention' },
-  { icon: Laptop, title: 'Flexible Learning', subtitle: 'Online & Offline' },
-  { icon: TrendingUp, title: 'Real Progress', subtitle: 'Build confidence' },
+  { icon: UserRound, title: 'Tuition Options', subtitle: 'Full or selected subjects' },
+  { icon: Laptop, title: 'Online Classes', subtitle: '6:00 AM–11:30 PM' },
+  { icon: TrendingUp, title: 'Regular Practice', subtitle: 'Syllabus & exam preparation' },
 ]
 
 export default function HomePage() {
@@ -44,7 +44,7 @@ export default function HomePage() {
         <div className="container hero-centered">
           <Reveal className="hero-stack">
             <span className="hero-pill-badge">
-              <GraduationCap size={15} /> Online &amp; Offline Tuition
+              <GraduationCap size={15} /> Online Tuition · Offline Mathematics
             </span>
 
             <h1 className="hero-title">
@@ -53,7 +53,7 @@ export default function HomePage() {
             </h1>
 
             <p className="hero-subtitle">
-              One-to-one guidance, clear concepts, and dedicated support for school and higher education students — online and offline.
+              Full subject and individual subject tuition, language classes, and exam-focused programs, with online classes scheduled around the student timetable.
             </p>
 
             <div className="hero-actions">
@@ -88,7 +88,7 @@ export default function HomePage() {
           <SectionHeading
             kicker="Subjects"
             title="Focused support across key subjects"
-            subtitle="Mathematics is our core strength, alongside dedicated guidance for Science, English, and more."
+            subtitle="Explore the tuition formats, languages, and programs currently offered by L² Academy."
             actionLabel="View All Courses"
             actionTo="/courses"
           />
@@ -161,7 +161,7 @@ export default function HomePage() {
             <span className="section-kicker">Classes &amp; Proof</span>
             <h3>How our sessions work</h3>
             <p>
-              Explore our online and offline tuition format, classes offered, and dedicated spaces for student progress.
+              Explore the online schedule, offline Mathematics option, and current grade ranges.
             </p>
             <Link to="/classes-results" className="text-link">
               View Classes &amp; Results <ArrowRight size={15} />

@@ -1,0 +1,75 @@
+import { Link } from 'react-router-dom'
+import { ArrowRight, Image as ImageIcon, MessageSquareQuote } from 'lucide-react'
+import { galleryItems, testimonialPlaceholders } from '../data/resultsData.js'
+import SectionHeading from '../components/SectionHeading.jsx'
+import Reveal from '../components/Reveal.jsx'
+
+export default function TestimonialsPage() {
+  return (
+    <div className="page-wrapper">
+      <section className="page-hero">
+        <div className="container">
+          <span className="page-kicker">Family Feedback &amp; Class Moments</span>
+          <h1>Testimonials &amp; Learning Moments</h1>
+          <p>
+            A preview of the feedback and media section. The cards below are sample layout content, not real family feedback or L² Academy student photos.
+          </p>
+        </div>
+      </section>
+
+      <section className="section-block">
+        <div className="container">
+          <SectionHeading
+            title="Parent & Student Feedback"
+            subtitle="Prototype cards show where approved feedback will appear. No real testimonials have been added yet."
+          />
+          <div className="two-col-grid">
+            {testimonialPlaceholders.map((item) => (
+              <Reveal key={item.id} className="surface-card testimonial-card placeholder-card">
+                <span className="placeholder-chip">Sample content</span>
+                <MessageSquareQuote size={24} className="quote-icon" />
+                <p className="testimonial-quote">“{item.quote}”</p>
+                <div className="testimonial-meta">
+                  <strong>{item.author}</strong>
+                  <span>{item.role}</span>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-block section-tinted">
+        <div className="container">
+          <SectionHeading
+            title="Class Photos & Videos"
+            subtitle="Sample stock images are shown only to preview the gallery layout. They are not academy class photos."
+          />
+          <div className="three-col-grid">
+            {galleryItems.map((item) => (
+              <Reveal key={item.id} className="gallery-card">
+                <div className="gallery-image-wrap">
+                  <img src={item.image} alt={item.alt} loading="lazy" />
+                  <span className="placeholder-chip"><ImageIcon size={13} /> Sample image</span>
+                </div>
+                <div className="gallery-card-body">
+                  <h3>{item.title}</h3>
+                  <p>{item.caption}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+          <div className="inline-cta-box">
+            <div>
+              <strong>Want to know more about classes?</strong>
+              <span>Ask about subjects, schedules, and tuition options.</span>
+            </div>
+            <Link to="/contact" className="btn btn-primary">
+              Make an Enquiry <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
+  )
+}

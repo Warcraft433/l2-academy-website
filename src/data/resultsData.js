@@ -1,117 +1,92 @@
 export const teachingModes = [
   {
-    title: 'Online One-to-One Tuition',
-    badge: 'Primary Mode',
+    title: 'Online Classes',
+    badge: 'Available 6:00 AM–11:30 PM',
     description:
-      'Live interactive sessions conducted online so students can learn comfortably from home with undivided teacher attention.',
+      'Online classes can be scheduled from morning to evening based on the student’s timetable.',
     points: [
-      'Screen-shared step-by-step problem solving',
-      'Direct interaction and immediate doubt clearing',
-      'Flexible scheduling around school hours',
+      '1.5 hours per class',
+      'Minimum 2 classes per week',
+      'Class frequency can increase based on parent requirements',
     ],
   },
   {
-    title: 'Offline Tuition (Where Applicable)',
-    badge: 'Location Dependent',
+    title: 'Offline Mathematics Classes',
+    badge: 'At the Academy Location',
     description:
-      'In-person tuition support available where applicable. Contact the academy to check local offline availability and batch options.',
+      'Offline classes are offered for Mathematics students from Class 6 through Engineering.',
     points: [
-      'Direct face-to-face guidance',
-      'Focused study environment',
-      'Location & schedule details confirmed on enquiry',
+      'Mathematics only',
+      '1.5 hours per class',
+      'Schedule and location details confirmed during enquiry',
     ],
   },
 ]
 
 export const classesOfferedSummary = [
   {
-    stage: 'Primary & Middle School',
-    grades: 'Classes 1 – 8',
-    focus: 'Building strong fundamentals, curiosity, and comfortable study habits.',
+    stage: 'Full Subject Tuition',
+    grades: 'LKG to Class 7',
+    focus: 'All subjects covered by one teacher.',
   },
   {
-    stage: 'High School',
-    grades: 'Classes 9 – 10',
-    focus: 'Concept clarity, regular problem practice, and structured exam preparation.',
+    stage: 'Individual Subject Tuition',
+    grades: 'Class 5 to Plus Two',
+    focus: 'Students can select individual subjects.',
   },
   {
-    stage: 'Higher Secondary',
-    grades: 'Plus One (+1) & Plus Two (+2)',
-    focus: 'In-depth subject mastery and confident preparation for board and higher studies.',
+    stage: 'Higher Secondary Streams',
+    grades: 'Plus One & Plus Two',
+    focus: 'Science, Commerce, Humanities, and Computer Science.',
   },
   {
-    stage: 'Higher Education',
-    grades: 'Engineering & College Mathematics',
-    focus: 'Dedicated support for university-level mathematics and analytical coursework.',
+    stage: 'Offline Mathematics',
+    grades: 'Class 6 to Engineering',
+    focus: 'In-person Mathematics classes at the academy location.',
   },
 ]
 
-// Replace placeholder images and captions with real classroom photos and online class screenshots.
+// Static prototype content only. Replace with family-approved material before publication.
 export const galleryItems = [
   {
-    id: 'gallery-1',
-    title: 'One-to-One Online Session (Sample Image)',
-    caption: 'Placeholder: Replace with an actual screenshot from a live L² Academy online class.',
+    id: 'gallery-prototype-1',
+    title: 'Photo story preview',
+    caption: 'A preview card for an academy-approved class photo and caption.',
     image: '/images/student-learning.jpg',
-    alt: 'Student studying with a notebook in a bright learning environment',
+    alt: 'Sample stock photo used to preview the gallery layout',
     isPlaceholder: true,
   },
   {
-    id: 'gallery-2',
-    title: 'Guided Study & Practice (Sample Image)',
-    caption: 'Placeholder: Replace with classroom or offline teaching session photographs.',
+    id: 'gallery-prototype-2',
+    title: 'Learning moment preview',
+    caption: 'This sample image is for layout demonstration only, not an L² Academy student.',
     image: '/images/learning-students.jpg',
-    alt: 'Students reading textbooks and learning together',
+    alt: 'Sample stock photo used to preview the gallery layout',
     isPlaceholder: true,
   },
   {
-    id: 'gallery-3',
-    title: 'Interactive Whiteboard Walkthrough (Slot Ready)',
-    caption: 'Placeholder: Space reserved for a mathematics problem-solving whiteboard screenshot.',
+    id: 'gallery-prototype-3',
+    title: 'Class activity preview',
+    caption: 'Replace with a real, approved photo or video before launch.',
     image: '/images/study-together.jpg',
-    alt: 'Students working through study materials',
+    alt: 'Sample stock photo used to preview the gallery layout',
     isPlaceholder: true,
   },
 ]
 
-// Strictly placeholder slots — do not add fabricated student marks, exam results, or quotes.
-export const progressPlaceholders = [
-  {
-    id: 'progress-1',
-    label: 'Student Progress Slot 01',
-    title: 'Concept Clarity & Confidence Milestone',
-    description:
-      'Placeholder for verified student progress notes (e.g., how regular one-to-one sessions helped improve comfort with Mathematics).',
-  },
-  {
-    id: 'progress-2',
-    label: 'Student Achievement Slot 02',
-    title: 'Academic Improvement Story',
-    description:
-      'Placeholder for genuine exam results or school assessment milestones once shared and approved by parents.',
-  },
-  {
-    id: 'progress-3',
-    label: 'Success Story Slot 03',
-    title: 'Subject Turnaround Highlight',
-    description:
-      'Placeholder for real student learning journeys—never fabricated statistics or unverified claims.',
-  },
-]
+export const progressPlaceholders = []
 
 export const testimonialPlaceholders = [
   {
-    id: 'testimonial-1',
-    author: 'Parent Feedback Placeholder',
-    role: 'Grade & Subject — To be added',
-    quote:
-      'Verified feedback from parents will be displayed here once permission is received.',
+    id: 'testimonial-prototype-1',
+    author: 'Parent name shown with permission',
+    role: 'Class and subject can be added',
+    quote: 'A parent’s approved feedback will appear in this space.',
   },
   {
-    id: 'testimonial-2',
-    author: 'Student Feedback Placeholder',
-    role: 'Class / Course — To be added',
-    quote:
-      'Genuine student experiences about one-to-one learning and concept clarity will appear here.',
+    id: 'testimonial-prototype-2',
+    author: 'Anonymous parent feedback',
+    role: 'Details shared only with permission',
+    quote: 'This card previews how a second written testimonial will appear.',
   },
 ]

@@ -2,7 +2,7 @@ export const academyStory = {
   introTitle: 'A learning space built around patience, clarity, and individual attention.',
   introParagraphs: [
     'L² Academy (L Square Academy) was created with a simple belief: every student can understand challenging subjects when concepts are explained clearly and without rush.',
-    'Through one-to-one online tuition—and offline support where applicable—we give students the space to ask questions freely, strengthen their fundamentals, and grow in confidence.',
+    'The academy offers full subject tuition for LKG to Class 7, individual subject tuition from Class 5 to Plus Two, language reading and writing classes, foundation courses, and exam-oriented crash courses.',
   ],
   mission:
     'To provide accessible, personalized, concept-first tuition that helps students move from memorization and hesitation to genuine understanding and self-confidence.',
@@ -15,7 +15,7 @@ export const academyStory = {
     },
     {
       title: 'Safe Space for Questions',
-      text: 'In a one-to-one setting, students never hesitate to pause and ask for another explanation.',
+      text: 'Tuition is arranged as full subject or selected subject classes based on the student’s class and needs.',
     },
     {
       title: 'Consistent Guidance',
@@ -48,7 +48,7 @@ export const founderProfile = {
       id: 'why-started',
       title: 'Why L² Academy Was Established',
       placeholder:
-        'Placeholder: Share the personal motivation behind starting L² Academy and focusing on one-to-one personalized guidance.',
+        'Placeholder: Share the personal motivation behind starting L² Academy.',
     },
     {
       id: 'approach',
