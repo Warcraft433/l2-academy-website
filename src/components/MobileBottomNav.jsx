@@ -1,9 +1,10 @@
 import { NavLink } from 'react-router-dom'
-import { BookOpen, Home, Info, PhoneCall } from 'lucide-react'
+import { BookOpen, Home, Info, MessageSquareQuote, PhoneCall } from 'lucide-react'
 
 const mobileTabs = [
   { label: 'Home', path: '/', icon: Home },
   { label: 'Courses', path: '/courses', icon: BookOpen },
+  { label: 'Testimonials', path: '/testimonials', icon: MessageSquareQuote },
   { label: 'About', path: '/about', icon: Info },
   { label: 'Contact', path: '/contact', icon: PhoneCall },
 ]

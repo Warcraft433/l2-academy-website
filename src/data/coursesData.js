@@ -35,12 +35,11 @@ export const coursesList = [
     title: 'Full Subject Tuition',
     gradeLevel: 'LKG to Class 7',
     description: 'All subjects are covered by one teacher.',
-    mode: 'Online; offline Mathematics only from Class 6 to Engineering',
+    mode: 'Online',
     format: 'Full subject tuition',
     duration: '1.5 hours per class',
     timings: 'Online classes available 6:00 AM–11:30 PM',
     schedule: 'Minimum 2 classes per week; can increase based on parent requirements',
-    feeDetails: 'Fees are based on the number of classes',
     highlight: true,
   },
   {
@@ -49,12 +48,11 @@ export const coursesList = [
     title: 'Individual Subject Tuition',
     gradeLevel: 'Class 5 to Plus Two',
     description: 'Students can select individual subjects according to their class and study needs.',
-    mode: 'Online; offline Mathematics only, from Class 6 to Engineering',
+    mode: 'Online',
     format: 'Selected subject or subjects',
     duration: '1.5 hours per class',
     timings: 'Online classes available 6:00 AM–11:30 PM',
     schedule: 'Minimum 2 classes per week; can increase based on parent requirements',
-    feeDetails: 'Fees are based on the number of classes',
     highlight: true,
   },
   {
@@ -63,12 +61,11 @@ export const coursesList = [
     title: 'Plus One & Plus Two Streams',
     gradeLevel: 'Plus One (+1) and Plus Two (+2)',
     description: 'Subject tuition for Science, Commerce, Humanities, and Computer Science streams.',
-    mode: 'Online; offline Mathematics only, from Class 6 to Engineering',
+    mode: 'Online',
     format: 'Individual subjects selected by the student',
     duration: '1.5 hours per class',
     timings: 'Online classes available 6:00 AM–11:30 PM',
     schedule: 'Minimum 2 classes per week; can increase based on parent requirements',
-    feeDetails: 'Fees are based on the number of classes',
     highlight: false,
   },
   {
@@ -82,7 +79,6 @@ export const coursesList = [
     duration: '1.5 hours per class',
     timings: 'Online classes available 6:00 AM–11:30 PM',
     schedule: 'Minimum 2 classes per week; can increase based on parent requirements',
-    feeDetails: 'Fees are based on the number of classes',
     highlight: false,
   },
   {
@@ -96,7 +92,6 @@ export const coursesList = [
     duration: '1.5 hours per class',
     timings: 'Online classes available 6:00 AM–11:30 PM',
     schedule: 'Minimum 2 classes per week; can increase based on parent requirements',
-    feeDetails: 'Fees are based on the number of classes',
     highlight: false,
   },
   {
@@ -110,7 +105,6 @@ export const coursesList = [
     duration: '1.5 hours per class',
     timings: 'Online classes available 6:00 AM–11:30 PM',
     schedule: 'Frequency can be increased based on parent requirements',
-    feeDetails: 'Fees are based on the number of classes',
     highlight: false,
   },
   {
@@ -124,7 +118,6 @@ export const coursesList = [
     duration: '1.5 hours per class',
     timings: 'Arrange a time with the academy',
     schedule: 'Minimum 2 classes per week; can increase based on parent requirements',
-    feeDetails: 'Fees are based on the number of classes',
     highlight: true,
   },
 ]

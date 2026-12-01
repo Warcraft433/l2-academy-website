@@ -87,7 +87,7 @@ export default function Footer() {
 
       <div className="container footer-bottom">
         <span>© {new Date().getFullYear()} {academy.legalName}. All rights reserved.</span>
-        <span>Online Tuition · Offline Mathematics Classes</span>
+        <span>Online &amp; Offline Tuition</span>
       </div>
     </footer>
   )

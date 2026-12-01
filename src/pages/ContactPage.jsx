@@ -1,56 +1,42 @@
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { Mail, MapPin, MessageCircle, Phone, QrCode, Send } from 'lucide-react'
+import { Mail, MapPin, MessageCircle, Phone, Send } from 'lucide-react'
 import { academy } from '../data/academyData.js'
 import { coursesList } from '../data/coursesData.js'
 import Reveal from '../components/Reveal.jsx'
 
-function SampleQrSvg() {
-  return (
-    <svg
-      viewBox="0 0 120 120"
-      width="160"
-      height="160"
-      className="sample-qr-svg"
-      role="img"
-      aria-label="Sample placeholder QR code"
-    >
-      <rect width="120" height="120" rx="8" fill="#ffffff" />
-      <rect x="10" y="10" width="30" height="30" rx="3" fill="none" stroke="#1b3b60" strokeWidth="5" />
-      <rect x="19" y="19" width="12" height="12" fill="#1b3b60" />
-      <rect x="80" y="10" width="30" height="30" rx="3" fill="none" stroke="#1b3b60" strokeWidth="5" />
-      <rect x="89" y="19" width="12" height="12" fill="#1b3b60" />
-      <rect x="10" y="80" width="30" height="30" rx="3" fill="none" stroke="#1b3b60" strokeWidth="5" />
-      <rect x="19" y="89" width="12" height="12" fill="#1b3b60" />
-      <path
-        d="M50 12h8v8h-8zM64 12h8v14h-8zM50 28h8v12h-8zM12 50h14v8H12zM34 50h12v8H34zM54 48h14v14H54zM76 50h12v8H76zM96 50h14v14H96zM50 70h10v10H50zM68 70h14v8H68zM88 68h10v14H88zM50 88h14v14H50zM72 88h12v10H72zM92 90h16v16H92zM72 104h14v6H72z"
-        fill="#1b3b60"
-      />
-    </svg>
-  )
-}
-
 export default function ContactPage() {
   const [searchParams] = useSearchParams()
   const preselectedCourse = searchParams.get('course') || ''
+  const requestedMode = searchParams.get('mode')
+  const preselectedMode = requestedMode === 'Offline Mathematics Tuition'
+    ? requestedMode
+    : 'Online Tuition'
 
   const [form, setForm] = useState({
     parentName: '',
     phone: '',
     grade: '',
     course: preselectedCourse,
-    mode: 'Online Tuition',
+    mode: preselectedMode,
     message: '',
   })
   const [status, setStatus] = useState(null)
 
   useEffect(() => {
-    if (preselectedCourse) {
-      setForm((prev) => ({ ...prev, course: preselectedCourse }))
-    }
-  }, [preselectedCourse])
+    setForm((prev) => ({
+      ...prev,
+      ...(preselectedCourse ? { course: preselectedCourse } : {}),
+      mode: preselectedMode,
+    }))
+  }, [preselectedCourse, preselectedMode])
 
   const whatsappDigits = academy.whatsappNumber.replace(/\D/g, '')
+  const whatsappLabel =
+    academy.whatsappDisplay &&
+    !/to be added|coming soon/i.test(academy.whatsappDisplay)
+      ? academy.whatsappDisplay
+      : academy.whatsappNumber
   const whatsappHref = whatsappDigits
     ? `https://wa.me/${whatsappDigits}?text=${encodeURIComponent(
         'Hello L² Academy, I would like to enquire about tuition.'
@@ -92,20 +78,20 @@ export default function ContactPage() {
           <span className="page-kicker">Parents &amp; Students</span>
           <h1>Contact &amp; Enquiry</h1>
           <p>
-            Ask about available subjects, the online schedule, offline Mathematics classes, and fees based on class frequency.
+            Ask about available subjects, class schedules, online and offline options, or fees.
           </p>
         </div>
       </section>
 
       <section className="section-block">
         <div className="container contact-page-grid">
-          {/* Left Column: Direct Contact & QR */}
+          {/* Left Column: Direct Contact */}
           <Reveal className="contact-info-stack">
             <div className="surface-card whatsapp-highlight-card">
               <span className="pill-badge">Fastest on Mobile</span>
               <h2>Chat on WhatsApp</h2>
               <p className="card-muted">
-                Have a quick question about class timings, Mathematics tuition, or demo availability?
+                Have a question about subjects, class timings, or tuition fees?
               </p>
               {whatsappHref ? (
                 <a
@@ -119,8 +105,18 @@ export default function ContactPage() {
               ) : (
                 <div className="placeholder-notice">
                   <MessageCircle size={18} />
-                  <span>{academy.whatsappDisplay} (Update in academyData.js)</span>
+                  <span>{academy.whatsappDisplay}</span>
                 </div>
+              )}
+              {whatsappHref && (
+                <a
+                  className="whatsapp-number-link"
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {whatsappLabel}
+                </a>
               )}
             </div>
 
@@ -131,7 +127,13 @@ export default function ContactPage() {
                   <Phone size={18} />
                   <div>
                     <small>Phone</small>
-                    <strong>{academy.phone || academy.phoneDisplay}</strong>
+                    {academy.phone ? (
+                      <a href={`tel:${academy.phone.replace(/[^+0-9]/g, '')}`}>
+                        {academy.phoneDisplay || academy.phone}
+                      </a>
+                    ) : (
+                      <strong>{academy.phoneDisplay}</strong>
+                    )}
                   </div>
                 </li>
                 <li>
@@ -151,22 +153,6 @@ export default function ContactPage() {
               </ul>
             </div>
 
-            <div className="surface-card qr-card">
-              <div className="qr-header">
-                <QrCode size={18} />
-                <span>Quick Contact QR Code</span>
-              </div>
-              <div className="qr-box">
-                {academy.qrCodeImage ? (
-                  <img src={academy.qrCodeImage} alt="L² Academy Contact QR Code" width="160" height="160" />
-                ) : (
-                  <SampleQrSvg />
-                )}
-              </div>
-              <span className="placeholder-chip">
-                {academy.isSampleQr ? 'SAMPLE QR CODE — Replace with your actual WhatsApp / Enquiry QR' : 'Scan to Connect'}
-              </span>
-            </div>
           </Reveal>
 
           {/* Right Column: Parent-Friendly Enquiry Form */}

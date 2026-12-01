@@ -1,13 +1,19 @@
 import { useEffect, useState } from 'react'
 import { NavLink, Link, useLocation } from 'react-router-dom'
-import { Menu, PhoneCall, X } from 'lucide-react'
+import { Menu, Moon, PhoneCall, Sun, X } from 'lucide-react'
 import { navigation } from '../data/academyData.js'
 import Logo from './Logo.jsx'
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [isDark, setIsDark] = useState(() => window.localStorage.getItem('l2-theme') === 'dark')
   const { pathname } = useLocation()
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = isDark ? 'dark' : 'light'
+    window.localStorage.setItem('l2-theme', isDark ? 'dark' : 'light')
+  }, [isDark])
 
   useEffect(() => {
     setMenuOpen(false)
@@ -50,6 +56,16 @@ export default function Navbar() {
           <Link to="/contact" className="btn btn-dark btn-sm header-enquire">
             <PhoneCall size={14} /> Contact Us
           </Link>
+          <button
+            type="button"
+            className="theme-toggle"
+            aria-label={`Switch to ${isDark ? 'light' : 'dark'} theme`}
+            aria-pressed={isDark}
+            title={`Switch to ${isDark ? 'light' : 'dark'} theme`}
+            onClick={() => setIsDark((current) => !current)}
+          >
+            {isDark ? <Sun size={19} /> : <Moon size={19} />}
+          </button>
           <button
             type="button"
             className="mobile-menu-btn"

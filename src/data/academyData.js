@@ -6,10 +6,10 @@ export const academy = {
   phone: '',
   phoneDisplay: '+91 XXXXX XXXXX (Placeholder)',
   whatsappNumber: '',
-  whatsappDisplay: 'WhatsApp number to be added',
+  whatsappDisplay: 'WhatsApp contact coming soon',
   email: '',
   emailDisplay: 'admissions@l2academy.example (Placeholder)',
-  location: 'Online classes available · Offline location: academy location (address to be added)',
+  location: 'Online classes available · Offline class location: academy location (address to be added)',
   instagram: '',
   facebook: '',
   youtube: '',
@@ -43,7 +43,7 @@ export const whyAcademy = [
   {
     icon: 'Laptop',
     title: 'Online & Offline Options',
-    text: 'Online classes are scheduled around the student timetable. Offline Mathematics tuition is available at the academy location from Class 6 to Engineering.',
+    text: 'Classes are available online and offline. See the class details for information about offline subjects and location.',
   },
   {
     icon: 'Layers',
@@ -59,23 +59,23 @@ export const whyAcademy = [
 
 export const homeCoursePreviews = [
   {
-    category: 'Offline Mathematics',
+    category: 'Individual Subjects',
     title: 'Mathematics',
-    subtitle: 'Class 6 to Engineering · Offline',
-    description: 'Offline Mathematics tuition at the academy location, with online subject classes also available.',
+    subtitle: 'Online & Offline',
+    description: 'Mathematics classes are available online and offline.',
     icon: 'Calculator',
   },
   {
     category: 'Plus One & Plus Two',
     title: 'Plus One & Plus Two',
-    subtitle: 'Four study streams',
+    subtitle: 'Sci · Com · Hum · CS',
     description: 'Subject tuition for Science, Commerce, Humanities, and Computer Science.',
     icon: 'Atom',
   },
   {
     category: 'Languages',
     title: 'Language Classes',
-    subtitle: 'Four languages',
+    subtitle: 'English · Malayalam · Hindi · Arabic',
     description: 'Reading and writing classes in English, Malayalam, Hindi, and Arabic.',
     icon: 'BookOpenText',
   },

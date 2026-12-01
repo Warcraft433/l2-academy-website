@@ -5,6 +5,14 @@ import { courseCategories, coursesList, institutionDetails, mathStrengthPoints }
 import SectionHeading from '../components/SectionHeading.jsx'
 import Reveal from '../components/Reveal.jsx'
 
+function courseEnquiryUrl(course) {
+  const mode = course.mode.startsWith('Offline')
+    ? 'Offline Mathematics Tuition'
+    : 'Online Tuition'
+  const params = new URLSearchParams({ course: course.title, mode })
+  return `/contact?${params.toString()}`
+}
+
 export default function CoursesPage() {
   const [searchParams, setSearchParams] = useSearchParams()
   const initialCategory = searchParams.get('category') || 'All'
@@ -118,13 +126,13 @@ export default function CoursesPage() {
                     <dd>{course.duration} · {course.timings}</dd>
                   </div>
                   <div>
-                    <dt><Calendar size={14} /> Schedule &amp; Fees</dt>
-                    <dd>{course.schedule} · {course.feeDetails}</dd>
+                    <dt><Calendar size={14} /> Schedule</dt>
+                    <dd>{course.schedule}</dd>
                   </div>
                 </dl>
 
                 <Link
-                  to={`/contact?course=${encodeURIComponent(course.title)}`}
+                  to={courseEnquiryUrl(course)}
                   className="btn btn-primary btn-sm course-enquire-btn"
                 >
                   Enquire / Join <ArrowRight size={15} />

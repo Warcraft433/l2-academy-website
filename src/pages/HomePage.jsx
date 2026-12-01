@@ -44,7 +44,7 @@ export default function HomePage() {
         <div className="container hero-centered">
           <Reveal className="hero-stack">
             <span className="hero-pill-badge">
-              <GraduationCap size={15} /> Online Tuition · Offline Mathematics
+              <GraduationCap size={15} /> Online &amp; Offline Tuition
             </span>
 
             <h1 className="hero-title">
@@ -88,7 +88,7 @@ export default function HomePage() {
           <SectionHeading
             kicker="Subjects"
             title="Focused support across key subjects"
-            subtitle="Explore the tuition formats, languages, and programs currently offered by L² Academy."
+            subtitle="Explore the classes, subjects, and programs available at L² Academy."
             actionLabel="View All Courses"
             actionTo="/courses"
           />
@@ -147,24 +147,26 @@ export default function HomePage() {
       <section className="section-block section-hairline">
         <div className="container home-split-minimal">
           <Reveal className="editorial-callout">
-            <span className="section-kicker">About Us</span>
-            <h3>A personal approach to teaching</h3>
-            <p>
-              Built on patience and concept clarity—giving every student room to ask questions without hesitation.
-            </p>
-            <Link to="/about" className="text-link">
-              About the Academy &amp; Founder <ArrowRight size={15} />
+            <div className="editorial-callout-top">
+              <span className="callout-icon"><UserRound size={19} /></span>
+              <span className="section-kicker">About L² Academy</span>
+            </div>
+            <h3>A thoughtful approach to learning</h3>
+            <p>Learn about the academy, its teaching approach, and the people behind it.</p>
+            <Link to="/about" className="callout-link">
+              Meet the Academy <ArrowRight size={15} />
             </Link>
           </Reveal>
 
           <Reveal className="editorial-callout" delay={0.06}>
-            <span className="section-kicker">Classes &amp; Proof</span>
-            <h3>How our sessions work</h3>
-            <p>
-              Explore the online schedule, offline Mathematics option, and current grade ranges.
-            </p>
-            <Link to="/classes-results" className="text-link">
-              View Classes &amp; Results <ArrowRight size={15} />
+            <div className="editorial-callout-top">
+              <span className="callout-icon"><BookOpenText size={19} /></span>
+              <span className="section-kicker">Classes &amp; Results</span>
+            </div>
+            <h3>Find the class that fits</h3>
+            <p>See class formats, schedules, and the grades and subjects available.</p>
+            <Link to="/classes-results" className="callout-link">
+              Explore Class Details <ArrowRight size={15} />
             </Link>
           </Reveal>
         </div>
