@@ -9,14 +9,17 @@ import CoursesPage from './pages/CoursesPage.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 import ContactPage from './pages/ContactPage.jsx'
 import TestimonialsPage from './pages/TestimonialsPage.jsx'
+import PageMetadata from './components/PageMetadata.jsx'
 
 export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <PageMetadata />
       <div className="app-shell">
+        <a className="skip-link" href="#main-content">Skip to main content</a>
         <Navbar />
-        <main className="app-main">
+        <main className="app-main" id="main-content" tabIndex="-1">
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/classes-results" element={<ClassesResultsPage />} />

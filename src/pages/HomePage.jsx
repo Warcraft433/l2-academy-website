@@ -1,4 +1,6 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import {
   ArrowRight,
   Atom,
@@ -8,6 +10,9 @@ import {
   Laptop,
   Layers,
   MessageCircle,
+  MessageSquareQuote,
+  ChevronLeft,
+  ChevronRight,
   TrendingUp,
   UserRound,
   UserRoundCheck,
@@ -16,6 +21,7 @@ import { homeCoursePreviews, whyAcademy } from '../data/academyData.js'
 import ParticleWaveCanvas from '../components/ParticleWaveCanvas.jsx'
 import SectionHeading from '../components/SectionHeading.jsx'
 import Reveal from '../components/Reveal.jsx'
+import { testimonialPlaceholders } from '../data/resultsData.js'
 
 const iconMap = {
   UserRoundCheck,
@@ -34,6 +40,14 @@ const heroPillars = [
 ]
 
 export default function HomePage() {
+  const [feedbackIndex, setFeedbackIndex] = useState(0)
+  const reduceMotion = useReducedMotion()
+  const currentFeedback = testimonialPlaceholders[feedbackIndex]
+
+  const moveFeedback = (direction) => {
+    setFeedbackIndex((index) => (index + direction + testimonialPlaceholders.length) % testimonialPlaceholders.length)
+  }
+
   return (
     <div className="page-home">
       {/* Typography-First Hero with Particle Wave */}
@@ -57,11 +71,11 @@ export default function HomePage() {
             </p>
 
             <div className="hero-actions">
-              <Link to="/courses" className="btn btn-primary">
-                Explore Courses <ArrowRight size={17} />
+              <Link to="/contact" className="btn btn-primary">
+                <MessageCircle size={16} /> Ask About Tuition
               </Link>
-              <Link to="/contact" className="btn btn-outline">
-                <MessageCircle size={16} /> Enquire Now
+              <Link to="/courses" className="hero-secondary-link">
+                Explore subjects <ArrowRight size={16} />
               </Link>
             </div>
           </Reveal>
@@ -114,6 +128,40 @@ export default function HomePage() {
                 </Reveal>
               )
             })}
+          </div>
+        </div>
+      </section>
+
+      <section className="home-feedback-section" aria-labelledby="home-feedback-title">
+        <div className="container home-feedback-layout">
+          <div className="home-feedback-intro">
+            <span className="section-kicker">Family voices</span>
+            <h2 id="home-feedback-title">Feedback belongs at the heart of learning.</h2>
+            <p>Approved parent and student feedback will appear here. The current cards are clearly marked previews.</p>
+            <Link to="/testimonials" className="callout-link">Browse feedback &amp; gallery <ArrowRight size={15} /></Link>
+          </div>
+          <div className="home-feedback-view" aria-roledescription="carousel" aria-label="Parent feedback previews">
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.article
+                key={currentFeedback.id}
+                className="home-feedback-card"
+                initial={reduceMotion ? false : { opacity: 0, x: 44, rotateY: -12, scale: 0.97 }}
+                animate={{ opacity: 1, x: 0, rotateY: 0, scale: 1 }}
+                exit={reduceMotion ? undefined : { opacity: 0, x: -44, rotateY: 12, scale: 0.97 }}
+                transition={{ duration: reduceMotion ? 0 : 0.55, ease: 'easeOut' }}
+                aria-live="polite"
+              >
+                <MessageSquareQuote size={26} className="quote-icon" />
+                <span className="placeholder-chip">Preview content</span>
+                <p className="testimonial-quote">“{currentFeedback.quote}”</p>
+                <div className="testimonial-meta"><strong>{currentFeedback.author}</strong><span>{currentFeedback.role}</span></div>
+              </motion.article>
+            </AnimatePresence>
+            <div className="home-feedback-controls">
+              <button type="button" className="carousel-control" aria-label="Previous feedback" onClick={() => moveFeedback(-1)}><ChevronLeft size={19} /></button>
+              <span className="carousel-count" aria-live="polite">{feedbackIndex + 1} / {testimonialPlaceholders.length}</span>
+              <button type="button" className="carousel-control" aria-label="Next feedback" onClick={() => moveFeedback(1)}><ChevronRight size={19} /></button>
+            </div>
           </div>
         </div>
       </section>

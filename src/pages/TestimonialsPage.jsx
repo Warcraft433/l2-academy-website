@@ -10,18 +10,24 @@ export default function TestimonialsPage() {
       <section className="page-hero">
         <div className="container">
           <span className="page-kicker">Family Feedback &amp; Class Moments</span>
-          <h1>Testimonials &amp; Learning Moments</h1>
+            <h1>Family Feedback &amp; Gallery</h1>
           <p>
-            A preview of the feedback and media section. The cards below are sample layout content, not real family feedback or L² Academy student photos.
+            Read family feedback and browse class photos and learning moments. All content currently shown is sample preview material.
           </p>
         </div>
       </section>
 
-      <section className="section-block">
+      <nav className="container content-jump-links" aria-label="On this page">
+        <a href="#family-feedback">Parent &amp; student feedback</a>
+        <a href="#class-gallery">Class photo gallery</a>
+      </nav>
+
+      <section className="section-block" id="family-feedback">
         <div className="container">
           <SectionHeading
+            kicker="Feedback"
             title="Parent & Student Feedback"
-            subtitle="Prototype cards show where approved feedback will appear. No real testimonials have been added yet."
+            subtitle="These sample cards preview the layout. Approved family feedback will be published here with permission."
           />
           <div className="two-col-grid">
             {testimonialPlaceholders.map((item) => (
@@ -39,9 +45,10 @@ export default function TestimonialsPage() {
         </div>
       </section>
 
-      <section className="section-block section-tinted">
+      <section className="section-block section-tinted" id="class-gallery">
         <div className="container">
           <SectionHeading
+            kicker="Gallery"
             title="Class Photos & Videos"
             subtitle="Sample stock images are shown only to preview the gallery layout. They are not academy class photos."
           />

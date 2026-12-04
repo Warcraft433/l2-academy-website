@@ -53,7 +53,7 @@ export const galleryItems = [
     title: 'Photo story preview',
     caption: 'A preview card for an academy-approved class photo and caption.',
     image: '/images/student-learning.jpg',
-    alt: 'Sample stock photo used to preview the gallery layout',
+    alt: 'Sample photo of a student studying with a notebook in a classroom',
     isPlaceholder: true,
   },
   {
@@ -61,7 +61,7 @@ export const galleryItems = [
     title: 'Learning moment preview',
     caption: 'This sample image is for layout demonstration only, not an L² Academy student.',
     image: '/images/learning-students.jpg',
-    alt: 'Sample stock photo used to preview the gallery layout',
+    alt: 'Sample photo of students reading together in a classroom',
     isPlaceholder: true,
   },
   {
@@ -69,7 +69,7 @@ export const galleryItems = [
     title: 'Class activity preview',
     caption: 'Replace with a real, approved photo or video before launch.',
     image: '/images/study-together.jpg',
-    alt: 'Sample stock photo used to preview the gallery layout',
+    alt: 'Sample photo illustrating students working together on study materials',
     isPlaceholder: true,
   },
 ]

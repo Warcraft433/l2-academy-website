@@ -31,7 +31,7 @@ export default function AboutPage() {
           <Reveal className="about-photo-frame" delay={0.08} style={{ position: 'relative' }}>
             <img
               src="/images/learning-students.jpg"
-              alt="Students engaged in focused textbook reading"
+              alt="Sample stock photo of students reading textbooks together; not an L² Academy class photo"
               loading="lazy"
             />
             <span className="placeholder-chip" style={{ position: 'absolute', top: '12px', left: '12px' }}>
